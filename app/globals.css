@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* optional but recommended */
+html, body {
+  background-color: #070b14;
+  color: #e5e7eb;
+}
